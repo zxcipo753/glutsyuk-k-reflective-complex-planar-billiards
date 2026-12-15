@@ -74,10 +74,12 @@ triangles for analytic mirrors and odd periods for algebraic mirrors
 avoiding the two isotropic points at infinity \cite{odd}. His
 classification of quadrilaterals for algebraic mirrors \cite{quad} and
 then analytic mirrors \cite{four} exhibits both reflection symmetry and
-confocality. Jandhyala \cite{five} treats period five. At general length
-one must explain why a third mechanism cannot arise by combining many
-locally chosen branches. In particular a mirror need not have a global
-algebraic intersection correspondence.
+confocality. Jandhyala \cite{five} treats period five. Glutsyuk also
+gave ways to combine reflective billiards by adding or erasing mirrors
+\cite[Definitions 6.3--6.4, Remark 6.5 and Example 6.6]{four}.
+The question here is one of necessity at arbitrary length. What forces
+a returning sequence of local choices to reduce, even when a mirror
+has no global algebraic intersection correspondence?
 
 \subsection{Lines, germs and orbits}
 Use $u=x+\ii y$, $v=x-\ii y$ in $\C^2\subset\PP^2(\C)$ with metric
@@ -100,12 +102,15 @@ We use the smooth local branches of analytic curves, allowing different
 branches at different occurrences. The only lines allowed as mirrors
 are nonisotropic affine lines. A \emph{mark} specifies the intersection
 point on the current line and the branch with its recentered graph.
-We require transversality at each chosen contact. Starting with two
-independent formal line coordinates at a nonisotropic line, the implicit
-function theorem gives the contact, and \eqref{reflection} gives the next
-line. This is an invertible formal change of coordinates, since the
-reverse step uses the same point. Generic statements about such a germ
-are made in the fraction field of its two-variable series ring.
+We require transversality at each chosen contact. Take two independent
+formal coordinates at any transverse central line. The incidence
+equation $L P(t)=0$ has derivative $L P'(t)\ne0$ at a smooth mark.
+Thus it determines the contact formally, even for an isotropic central
+line. Only the mirror tangent must be nonisotropic for
+\eqref{reflection} to be projectively invertible. Indeed its matrix
+squares to $(a_tb_t)^2$ times the identity. The reflected line is
+again transverse, and the reverse step uses the same contact. Each
+step is therefore a formal change of line coordinates.
 
 \begin{defn}
 For analytic mirrors $a_1,\ldots,a_k$ in the sense of
@@ -121,16 +126,39 @@ We always retain cyclic distinctness of neighboring vertices when
 passing from line identities to polygons.
 \end{defn}
 
-Here and below one can shrink to finite smooth contacts and nonisotropic
-edges. Indeed the chord of distinct transverse contacts is a local
-coordinate on $\LL$, with inverse given by the two implicit intersections.
-On countably many branch charts the successive remaining contacts are
-holomorphic functions of the chord, and closure is an analytic equation.
-A countable union of proper analytic subsets of open charts has measure
-zero. Thus an open set of extendable pairs gives a chart on which closure
-is identical. Each edge then varies over an open set, and each vertex
-varies submersively on its branch. This also justifies avoiding the
-exceptional loci. The formal statement uses the same invertible Jacobians.
+\paragraph{Analytic families.}
+First remove exceptional initial parameters. On each normalization
+the critical points of the parametrization and the preimages of the
+line at infinity are discrete, hence countable, since the map is
+nonconstant and no mirror lies at infinity. For $P_1,P_2$ these
+exceptions give null sets in the product. At the remaining distinct
+transverse pairs the chord is a local coordinate on $\LL$, with
+inverse given by the two implicit intersections.
+
+On a chart of preceding finite immersed contacts the map from the
+initial pair to the next incident line is locally invertible by the
+reverse reflection construction. If the next contact is the first
+exceptional one, its line lies in a pencil through one of countably
+many exceptional images. These pencils and the two isotropic pencils
+pull back to proper analytic subsets on the chart. At each step take
+a countable subcover of the regular incidence locus by implicit
+charts, possible by second countability of the finite product of
+normalizations and line spaces. Thus all the excluded initial pairs
+together form a null set. On each remaining connected chart, incidence
+at the last vertex and return to the initial chord are holomorphic
+equations. If every closure locus were proper, their countable union
+could not cover the remaining part of an open set of extendable
+pairs. Hence closure holds identically on some chart.
+
+\paragraph{Formal families.}
+The prescribed closed point stays fixed. For smooth transverse formal
+branches at distinct initial points the same two implicit intersections
+invert the chord map, regardless of its central direction. Write
+$\mathcal O=\C[[\xi,\zeta]]$ for the original two-parameter ring.
+Each moving edge gives formal coordinates at its own central line,
+so its line coordinates are algebraically independent over $\C$ in
+$\Frac\mathcal O$. In particular $I$ is nonzero there even when its
+constant term vanishes.
 
 \subsection{The reduction criterion}
 For a smooth conic $B$ let $D_B$ be an equation of its dual. Two
@@ -163,8 +191,24 @@ affine plane. Conversely these two conditions suffice.
 A word is reduced if no sequence of interchanges permits either
 shortening operation. We count each nonzero power as one letter. A
 shortening procedure terminates since the letter count decreases.
-We require no canonical order. Transport can be performed at the generic
-point, even when an intermediate formula has a pole at a chosen center.
+We require no canonical order. All rational transports take place over
+the original fraction field, with a temporary algebraic extension
+if a unit direction is used. Generic nonisotropy suffices. Even when
+an intermediate formula has a pole at the center, equality of the
+original formal maps follows by injectivity of
+$\mathcal O\incl\Frac\mathcal O$ in a common line chart.
+
+The first two corollaries address Glutsyuk's Conjectures A and B
+\cite[\S6, pp.~63--65 of the arXiv text]{four}. Immediately after
+Conjecture B he announced the result for smooth irreducible algebraic
+curves and for certain singular ones under conditions on singularities
+or the tangential correspondence. For a single mirror, Weinreich
+\cite[\S7.3, Theorem 7.14]{weinreich} excluded every period for the
+Fermat hyperbola and the generic algebraic curve of each degree
+$d\ge2$ over $\C$. His more restrictive definition requires the graph
+of the iterated algebraic correspondence on position and direction to
+contain the diagonal. Here we work with local choices on unoriented
+lines and allow any irreducible analytic mirror.
 
 \begin{cor}[Glutsyuk's Conjecture A]\label{oddcor}
 For every odd $k\ge3$ there is no $k$-reflective complex analytic or
@@ -210,8 +254,9 @@ isotropic pencil. Polynomial integrability and the degree of the odd
 divisor eliminate this ambiguity.
 \item[(M2)] There are two additional configurations at infinity for
 conics. One is conjugate to the ordinary parabola. In the other a
-nonzero norm can be a conic class. We use the original square relation
-a second time, on a generic confocal caustic.
+nonzero norm can be a conic class, so the real-quadric argument of
+\cite[Proposition 8.1(1)]{PW} no longer suffices. We use the original
+square relation a second time, on a generic confocal caustic.
 \item[(M3)] Every flex of a cubic may be exceptional for the metric.
 We compute in all six positions of a point and its tangent.
 \item[(M4)] In degree four the same computation must work on an
@@ -816,7 +861,9 @@ switched point has a denominator vanishing at a joint tangency.
 
 Use \eqref{graze} for $M$ on the common line $L$. Take the residue
 $E^0=J_M G$ at the tangent line with independent relative bases as
-before, and $F^0=E^0J_B$ with $B$ free. Keep the first $M$ point fixed
+before, and $F^0=E^0J_B$ with $B$ free. Fix a component for the
+algebraic compositum of $J_M$ and $G$ over these bases. The argument
+works on every compatible component. Keep the first $M$ point fixed
 and translate $G,J_B$ with $L$. This embeds $GHJ_B$ in $F^0((\nu))$.
 The coefficients of $GH$ lie in $E^0$. Consider the projective residue
 of $A$ on $L_-$. It cannot be stationary, since the tangent curve
@@ -874,14 +921,31 @@ independent modulo $\nu$ over $\C'((\theta))$ since $D(\theta,0)$
 has order one. Looking at the first coefficient in this basis gives
 injectivity.
 
-On $\nu=0$ the variable $a$ restores the missing transverse incidence
-of $A$. More precisely, for finite truncations of dimensions
-$h_A,h_M,g$ including the initial jets and the background line, the
-center has dimension $h_A+h_M+g-4$ by independent choices over the
-line. The $A$ angle is a unit times $a$ and adds one by its positive
-order. This is the full dimension of the transverse $A$ incidence
-with the tangent $M$ data and $G$. Regularity therefore gives the same
-free incidence as above. The relative bases of $A$ and $G$ remain
+On $\nu=0$ choose the algebraic compositum of $J_M$ and $G$ on
+the same component as at the first grazing, with the sheets lifted
+from the joint center. For finite truncations of dimensions
+$h_A,h_M,g$ containing the initial jets and the background line,
+independence over the common tangent line gives the joint center
+dimension $h_A+h_M+g-4$. On the normalized central branch the
+$\theta$-adic specialization has uniformizer $a$, since
+$a^2=D(\theta,0)$ and $\ord_\theta D(\theta,0)=1$. Lift a
+transcendence basis of the joint center over $\C$ to the translated
+incidence algebra in $R/(\nu)$, localizing at denominators with
+nonzero residue. Such lifts exist by expressing the basis in the
+specialized generators. Reduction is injective on the field they
+generate, since every nonzero polynomial in the lifts has nonzero
+residue. This field is trivially valued. The $A$ angle is a unit
+times $a$, hence transcendental over it, as the nonzero terms of a
+polynomial in the angle have distinct orders.
+
+The image in $k_1$ thus has transcendence degree at least
+$h_A+h_M+g-3$, the full dimension of the transverse $A$ incidence
+over the tangent $M$ data and $G$. For any proposed nonzero kernel
+element take a finite subalgebra containing it, the lifts and the
+angle, enlarging the truncations as necessary. Regularity of the
+free incidence on the chosen component gives a domain, and a
+nonzero prime kernel would lower this dimension. This proves the
+required embedding. The relative bases of $A$ and $G$ remain
 jointly independent over the two nearby $M$ marks in $k_1((\nu))$,
 since the latter expand over the translated $M$ tangent data and a
 lowest-order relation would contradict the independence just proved.
@@ -1078,8 +1142,8 @@ offset $-1/((1+a^2)k)$, and for \eqref{log} the pullback is
 $\dd v-c_1\dd u/(u-u_0)=\dd c_2$. In the latter case the kernel of
 $\eta$ is reflection invariant on a fixed mirror. In fact with
 $s=c_1/(u-u_0)$, $m'=s^2/m$, $b'=mu+b-m'u$, substitute
-$(s-m)\dd u=u\,\dd m+\dd b$ in the reflected form to get a
-proportional form. Only preservation of the kernel is asserted.
+$(s-m)\dd u=u\,\dd m+\dd b$ in the reflected form to obtain
+$\dd b'+u_0\,\dd m'+c_1\,\dd m'/m'=(s/m)\eta$.
 
 In the original path let $F_0=GJ_B$, $F=F_0H$. This is a regular
 extension of relative dimension one, since $M$ is free and has
@@ -1209,21 +1273,35 @@ over $E$.
 \end{proof}
 
 \begin{lem}[One sheet]\label{onesheet}
-Let $N/K$ split a polynomial with natural group $S_m$, $m\ge3$, and
-write $K(P)$ for one sheet. Suppose $E/K$ is a tower disjoint from
-$N$, whose steps after adjoining $N$ are regular extensions, single
-sheets of full symmetric groups or multiquadratic extensions.
+Let $N/K$ be the splitting field of a polynomial with natural group
+$S_m$, $m\ge3$, and write $K(P)$ for one sheet. Suppose $E$ and $N$
+are linearly disjoint over $K$. Require a tower of subfields of $E$
+\[
+ K=E_0\subseteq E_1\subseteq\cdots\subseteq E_r=E
+\]
+such that each $NE_i/NE_{i-1}$ is regular, a single natural sheet
+of a full symmetric group of degree at least three, quadratic or
+trivial. In particular one can group quadratic generators of a
+multiquadratic step defined over the preceding original field,
+refining that step inside $E$.
 If $a\in K(P)^*$ and $b\in E^*$ satisfy $ab\in E(P)^{*2}$, their
 classes descend to a common class over $K$.
 \end{lem}
 \begin{proof}
 A root in $E(P)$ gives equivariant roots $w_i^2=a_i b$ in $NE$.
-The classes $[a_i/a_j]$ die in $NE$. The kernel from $N$ has a
-filtration with trivial one-dimensional factors for $S_m$. Indeed
-take successive kernels, refining multiquadratic steps over the
-original tower into quadratic steps. Regular steps and sheets of
-degree at least three kill nothing, and a quadratic step kills at most
-one dimension. All stages are stable under $S_m$ fixing $E$.
+The classes $[a_i/a_j]$ die in $NE$. Filter the kernel by
+\[
+ F_i=\ker\bigl(\sq{N}\longrightarrow\sq{NE_i}\bigr).
+\]
+Linear disjointness identifies $\Gal(NE/E)$ with $S_m$. It fixes
+each $E_i$ pointwise, so each $F_i$ is stable. This is why the
+refinement must be made inside $E$ before adjoining $N$. The quotient
+$F_i/F_{i-1}$ embeds in the square-class kernel of $NE_i/NE_{i-1}$.
+A regular step kills nothing, as does a natural sheet of degree
+at least three, since its point stabilizer contains an odd permutation
+and hence fixes no quadratic subfield. A quadratic step kills only
+its defining class. Every nonzero quotient thus has dimension one
+over $\F_2$ and trivial action.
 The span of the ratios has no nonzero trivial quotient: all pairs are
 conjugate and the three edges of each triangle sum to zero. Intersect
 with the filtration to see that this span is zero. Thus $w_i/w_j\in N$.
@@ -1317,9 +1395,11 @@ pencil with two residual points contradicts the connected double cover
 given by projection from a double point with one nonimmersed branch.
 
 At a triple point with multiplicities $(2,1)$ projection is birational.
-Place its preimages at $0,\infty$ in this order. Sections through the
-point are spanned by $t^2,t^3$ after removing the common divisor.
-Subtracting these terms from a third section and rescaling gives
+Place its preimages at $0,\infty$ in this order. In coordinates
+$[T:S]$, $t=T/S$, the sections through the point are spanned by
+$T^2S^2,T^3S$ before removing the base divisor $2[0]+[\infty]$.
+Dividing by $T^2S$ leaves $S,T$, or $1,t$ in the affine chart.
+Subtracting the original $t^2,t^3$ terms from a third section and rescaling gives
 $1+bt+t^4$. Intersect the tangent at $t$ with this parametrization
 and divide out $(u-t)^2$. The residual equation and discriminant are
 \[
@@ -1456,7 +1536,9 @@ odd part of $\disc F\cdot\disc G_1\cdot\disc G_q$ is
 \begin{equation}\label{oddpart}
  (3q^2+2q+3)H(q)H^*(q).
 \end{equation}
-Here are the coefficients of $H$ in \emph{ascending} order.
+Here are the coefficients of $H$ in \emph{ascending} order. We take
+$H$ from $\disc G_1$ in the first four rows and from $\disc G_q$
+in row V, up to constants and squares.
 \begin{center}
 \begin{tabular}{@{}lrrrrrrr@{}}
 \toprule
@@ -1667,16 +1749,29 @@ For a nonvertical graph $q=(ap+b)/(cp+d)$ of bidegree $(1,1)$ put
 \]
 A return to bidegree $(1,1)$ requires both consecutive degrees one
 and this suffices, since the parametrization is then birational.
-If $c\ne0$, $N_j$ is quadratic except for $j=1$.
-For $j\ne0$ its common roots with $D$ can only be $p=0$ with
-$b=0$, by the formula and $ad-bc\ne0$. Also $cp+d$ cannot divide
-$N_j$ unless $j=-1$. For $j\ge3$ or $j\le-2$ both factors are quadratic, with at
-most two degrees canceled at zero, so the degree is at least two.
-At $j=2$ the numerator has degree three. To cancel two degrees
-requires $b=0$ and $a=-d$ so that $D$ has a double zero there.
-The same criterion holds at $j=-1$ by exchange, or by first
-canceling $cp+d$ in $N_{-1}$. In that exceptional case both degrees
-are one. The original graph is the involution $q=-dp/(cp+d)$,
+We take the maximum of the numerator and denominator degrees after
+cancellation. Suppose $c\ne0$ and put $\Delta=ad-bc\ne0$. With
+nominal degrees two for $N_j,D$ and one for $cp+d$, we have
+\[
+ \Res_p(N_j,D)=-4bcj^2\Delta,\qquad
+ \Res_p(cp+d,N_j)=-c(j+1)\Delta .
+\]
+Indeed $N_j$ reduces to $2j(ap+b)$ modulo $D$, and evaluating at
+$-d/c$ gives the second formula. For $j\ne0$ a common root with
+$D$ forces $ap+b=p(cp+d)=0$, hence $p=b=0$ by invertibility.
+For $j\ge3$ or $j\le-2$ both numerator factors are quadratic and at
+most two degrees cancel at zero, so $\deg p_j\ge2$.
+
+At $j=2$ we have $N_1=2(ap+b)$. If $a=0$, then $bc\ne0$ and the
+quadratic numerator is coprime to the cubic denominator, so
+$\deg p_2=3$. If $a\ne0$ both degrees start at three. Cancellation
+of two degrees requires $b=0$, hence $ad\ne0$. Now
+$D=p(cp+d+a)$ must have a double zero, so $a=-d$. Conversely both
+numerator factors vanish at zero in this case and the reduced
+fraction has degree one. Exchange replaces $(a,b,c,d)$ by
+$(d,-b,-c,a)$ and $p_j$ by $p_{1-j}$, giving the same criterion
+for $j=-1$. The sole returning nonaffine graph is therefore the
+involution $q=-dp/(cp+d)$,
 a point-pencil since $p+q=-(c/d)pq$. Its equation is
 $h(r-1)(r+1)=-2d/c$ and translation by one gives
 $hr(r-2)=-2d/c$, an affine graph. Hence it is precisely the
@@ -1754,8 +1849,12 @@ Confocality fixes $c,v_0$, hence $|k|$, and the assertion follows.
 \end{proof}
 
 \begin{rem}[Why a second descent is necessary]\label{failure}
-Assertion (1) of the power norm proposition in \cite{PW} does not
-extend to this conic. For $P_0=(u_0,0)$ take
+The vanishing statement of \cite[Proposition 8.1(1)]{PW} assumes
+real Euclidean quadrics with smooth real open pieces. The type 5
+parabola has a double isotropic point at infinity, which cannot
+occur for a real parabola since conjugation exchanges the isotropic
+points. The following examples disprove only the naive extension to
+arbitrary complex quadrics. For $P_0=(u_0,0)$ take
 $f_{P_0}=(Au_0+C)/A$. Formula \eqref{hr} gives
 $f_{P_0}=u_0+h(1-r^2)/2$. Its two unit shifts have product
 \[
@@ -1792,7 +1891,7 @@ This includes the line kernel calculation with $b=1$. Its full strength
 is used for the opposite ends. The final line in \eqref{pathrelation}
 will remain in the field after removal of any initial block of $U$.
 
-\begin{proof}
+\begin{proof}[Reduction of Proposition~\ref{normpath} to a parity condition]
 Write $w^2=ab$ and let $\tau$ be the involution fixing $E_U$.
 Put $z=w\tau(w)/b\in E_U$. Then $z^2=a\tau(a)$ has class
 $\beta\in V(U)$ by the assumed kernel. Formula \eqref{ordinarynorm}
@@ -1869,7 +1968,9 @@ of $S$ therefore sum modulo two to the order of
  D_B=4\{c(c-1)W_1^4-2c\mu W_1^2+v_0\}
 \end{equation}
 by \eqref{trace}. This parity statement works even at zeros of a
-chosen denominator.
+chosen denominator. It remains to reconcile these orders with the
+support allowed by \eqref{lastnorm}.
+\end{proof}
 
 \subsection*{Which dual conics can contain a translated root?}
 Set $\beta_0=1/(2\sqrt{c-1})>0$, using the positive real number
@@ -1943,7 +2044,7 @@ comparison of powers zero through four leaves just
 $q_{AA}/q_{BC}=(1-\alpha_1^2)/(4c\alpha_1^2)$.
 \end{proof}
 
-We finish the proof of Proposition~\ref{normpath} in three cases.
+\begin{proof}[Completion of the proof of Proposition~\ref{normpath}]
 At a finite point of the $W_2$-line an odd order of the norm in
 \eqref{lastnorm} must be a zero of some dual conic in $V(R)$, since
 the chart $B=-1$ has no denominator there. All such conics are
@@ -1965,8 +2066,11 @@ coordinates $u_1,u_2$ on $v=cu^2$ at the block input. Set
  \omega=\frac{1+2\ii\beta_0}{1-2\ii\beta_0},\qquad
  X=\frac{u_1+\omega u_2}{u_1+u_2}.
 \]
-Since $(\omega-1)^2/\omega=-4/c$, the product $X\,JX$ has class
-$d_B(L_1)$: the chord slope and intercept are
+Since $(\omega-1)^2/\omega=-4/c$, we obtain
+\[
+ X\,JX=\omega\left(1-\frac{4u_1u_2}{c(u_1+u_2)^2}\right).
+\]
+This has class $d_B(L_1)$ since the chord slope and intercept are
 $c(u_1+u_2),-cu_1u_2$. Consequently $[S]=[X]+[g(L_1)]$ for some
 $g\in K_1^*$. Indeed $S/X$ has square norm, so after dividing by a
 base square root of the norm it has norm one. An element $y$ of
@@ -1988,7 +2092,12 @@ Equivalently on the $W_2$-line put $W_1=W_2-m\delta$ and
 $u_1=W_1(W_1-\delta)$, $u_2=W_1(W_1+\delta)$.
 Then $X$ is a nonzero constant times
 $(W_1+2\ii\beta_0\delta)/W_1$. The other output choice is its
-value at $-W_2$. Thus the norm has one odd zero in
+value at $-W_2$. Their product gives the output norm
+\[
+ \Nm_{K'/K_2}(X)=\frac{(1+\omega)^2}{4}
+ \frac{W_2^2-(m-2\ii\beta_0)^2\delta^2}{W_2^2-m^2\delta^2}
+\]
+after base change to the caustic. Thus the norm has one odd zero in
 $(m-2\ii\beta_0)\delta+2m\Z\delta$ and one odd pole among
 $\{(2j+1)|m|\delta:j\ge0\}$. The norm of $g$ contributes even
 total parity in the first set by reindexing. In the second set its
@@ -2038,27 +2147,34 @@ part of assertion 1 has been proved in Sections~\ref{grazing}--\ref{flag}
 using shorter assertions only.
 
 \subsection{Retaining a splitting field}
-We detail the tower convention for Lemma~\ref{onesheet}. For
-$M U$ with $M$ algebraic of degree at least three retain its splitting
-field at $L_1$ and build $E_U$ from that cut, one marked letter at
-a time. If $U$ does not begin with $M$, assertion 2 for the interval
-ending at each new algebraic letter keeps the entire new splitting
-field disjoint from the retained one over the preceding interval.
-Indeed the exception would require an accessible occurrence of $M$.
-The group of the new letter before this base change is given by
-assertion 1 in the reverse order. Free steps remain regular after
-the base change. Thus the full retained field stays disjoint from the
-tower, whose steps have exactly the form in Lemma~\ref{onesheet}.
-If $U$ starts with $M$ at $Q$, start over $K_1(Q)$ retaining the
-residual group for the first mark $P$. The intervening $Q$ prevents
-the exception for every subsequent letter. One may also start after
-a previously adjoined initial block of the tower.
+For $M U$ with $M$ algebraic of degree $e\ge3$, let $P$ be its
+mark and retain its splitting field at $L_1$. Suppose first that
+$U=U_1\cdots U_r$ does not start with $M$. The tower for
+Lemma~\ref{onesheet} consists of the actual prefix fields
+$E_i=E_{U_1\cdots U_i}\subseteq E_U$, starting with $E_0=K_1$.
+We adjoin one marked letter at a time, including a separate quadratic
+step for each conic power or residual cubic. For an algebraic letter
+$U_i$, assertion 1 in reverse order gives its full or residual
+symmetric group over $E_{i-1}$. Assertion 2 on $M U_1\cdots U_i$
+makes its splitting field disjoint over $E_{i-1}$ from the retained
+field extended to $E_{i-1}$. The exception would require an occurrence
+of $M$ able to pass all its predecessors in $U$. A free letter gives
+a regular extension, still regular after the finite base change.
+Inductively the retained field stays linearly disjoint from $E_U$
+over $K_1$ and every step has the required type after base change.
 
-For opposite ends we will use this convention only \emph{inside}
-the middle, so all intervals here are shorter. For the marked kernel
-at length $N$ it will be used after assertion 2 has been established
-at that length. We next handle the only residual group too small for
-one-sheet descent.
+If $U$ begins with $M$ at $Q$, the first field is instead
+$K_1(Q)=K_2(Q)$. Retain the splitting field of the residual choices
+of $P$ with group $S_{e-1}$ and append the remaining letters inside
+$E_U$. The intervening $Q$ prevents the exception in assertion 2 for
+each subsequent letter. This gives the same disjointness and refinement
+over $K_1(Q)$, with one-sheet descent applicable when $e\ge4$.
+
+For opposite ends we use these constructions only inside the middle
+of length at most $N-2$, where all four assertions are already
+known. The marked kernel at length $N$ will use them only after
+assertions 2 and 1 at length $N$ have been proved. The residual
+cubic requires a separate argument.
 
 \begin{lem}[Residual cubic]\label{residual}
 Let $M M R$ have successive cuts $L_0,L_1,L_2$ at the first two
@@ -2092,16 +2208,23 @@ transitivity would make $a$ a base function and $[u]=0$. Therefore
  T_0=\operatorname{Tr}_{\rm res}(a)+2\sqrt u\in K'(Q)^*
 \]
 with $w+w'\in E_{MR}$. Retain the cubic splitting field for $Q$
-over $K_2$, first up to $K'$ and then through $E_R$. This is allowed
-by the tower convention since $R$ does not start with $M$.
-Lemma~\ref{onesheet} over $K'$ gives $[T_0]$ from $K'$. Change a
+over $K_2$ through the reordered $R$. Since $R$ does not start
+with $M$, the prefix argument gives disjointness through $E_R$.
+Over $K'$ the retained group is still $S_3$. Starting at $K'$
+and adjoining the remaining letters of $R$ individually inside
+$E_R$ gives the refinement for Lemma~\ref{onesheet}, so $[T_0]$
+comes from $K'$. Change a
 sign in $K'$ fixing $Q$ and negating $\sqrt u$. The product with
 the conjugate of $T_0$ is the squared difference of the two residual
 values of $a$. Its class in $K'(Q)$ is $\delta_M(L_1)$, since that
 difference is anti-invariant for the residual transposition. Thus the
-class comes from $K'$. Apply Lemma~\ref{onesheet} again, now over
-$K_2$ with tower $K'$, to descend $\delta_M(L_1)$ to $K_2$ on the
-incidence of $Q$. This contradicts Lemma~\ref{plane}. Hence $[u]=0$
+class comes from $K'$. For the second use of Lemma~\ref{onesheet}
+the base is $K_2$ and the tower ends at $K'$. By
+Lemma~\ref{commute} the actual conic block is generated by roots of
+the individual $d_C(L_2)$ with radicands already in $K_2$. Adjoining
+them one by one inside $K'$ gives a quadratic refinement disjoint
+from the cubic splitting field. Thus $\delta_M(L_1)$ descends to
+$K_2$ on the incidence of $Q$, contradicting Lemma~\ref{plane}. Hence $[u]=0$
 in the single-sheet field in every case. Relabeling $Q$ as $P$ in
 the norm formula proves the lemma.
 \end{proof}
@@ -2123,15 +2246,20 @@ of confocal conic signs. The right side stays at the final cut.
 Suppose the remaining middle starts with a nonconic $M$. The left
 class $f(L_0)$ on this incidence agrees with the final class over
 the suffix. If $M$ is nonalgebraic use Lemma~\ref{freedescent};
-if algebraic with no immediate repetition use the tower convention
-and Lemma~\ref{onesheet}. Either gives descent to $K_1$, impossible
+if algebraic with no immediate repetition apply Lemma~\ref{onesheet}
+over $K_1$ with the retained full group and the individual prefix
+fields inside the remaining suffix field. All intervals used for
+disjointness and the step types lie inside $D$. Either argument
+gives descent to $K_1$, impossible
 by Lemmas~\ref{plane} and \ref{monodromy}. For a repeated cubic
 Lemma~\ref{residual} gives the same contradiction, since the final
 class belongs to $E_R$ even when $R$ is empty.
 
-For a repeated $M$ of degree at least four denote the first two
-marks by $P,Q$. One-sheet descent for the residual group over
-$K_1(Q)$ gives a class $b(Q)$ equal to $f(L_0)$ on the ordered pair
+For a repeated $M$ of degree $e\ge4$ denote the first two
+marks by $P,Q$. Start at $K_1(Q)$ with $S_{e-1}$ for $P$.
+The successive letters after $Q$ refine the original suffix field
+from this base, disjointly by assertion 2 on subintervals of $D$.
+Lemma~\ref{onesheet} gives a class $b(Q)$ equal to $f(L_0)$ on the ordered pair
 and agreeing with the final class over the suffix starting at $Q$.
 The parity hypothesis of Lemma~\ref{twosheet} holds for $f(L_0)$.
 Ordinary descent is impossible as before. Its only alternative is
@@ -2139,7 +2267,11 @@ degree four and
 \[
  [b(Q)]=\delta_M(L_1)+f(L_2).
 \]
-Apply the same descent at $Q$. If this class comes from $K_2$,
+At $Q$ apply Lemma~\ref{onesheet} over $K_2$ with $S_4$ if the
+next letter differs from $M$ or is absent. For another repetition
+at $Q'$ start over $K_2(Q')$ with $S_3$. In each case take the
+individual remaining letters inside the suffix field, with the
+same shorter-interval disjointness. If this class comes from $K_2$,
 then $\delta_M(L_1)$ transfers through its own reflection, impossible.
 If a further repetition leads to the ordered-pair exception, the two
 copies of $f(L_2)$ cancel in \eqref{pair}, leaving precisely the
@@ -2176,17 +2308,23 @@ One marked sheet leaves exactly its point stabilizer $S_{e-1}$.
 This proves assertion 1 at length $N$.
 
 \subsection{Assertion 3}
-For $M U$ with $M$ algebraic of degree at least three and no
-immediate repetition, a killed class descends to $K_1$ by
-Lemma~\ref{onesheet} with $b=1$, using the tower now justified
-through length $N$. The shorter line kernel gives exactly $V(U)$.
-For a repeated cubic, Lemma~\ref{residual} gives descent. Over
+Assertions 1 and 2 now hold through length $N$. For $M U$ with
+$M$ algebraic of degree $e\ge3$ and no immediate repetition,
+retain $S_e$ over $K_1$ and refine $E_U$ by its individual prefix
+fields. Disjointness now includes the last letter even when the
+interval is the whole word. Lemma~\ref{onesheet} with $b=1$ descends
+a killed class to $K_1$. The shorter line kernel gives exactly $V(U)$.
+For a repeated cubic, Lemma~\ref{residual} gives descent using only
+shorter kernel assertions on the suffix and its intervals. Over
 $E_U$ the remaining quadratic adjunction kills just the residual
 sign $\delta_M(L_1)$. Since $V(U)=0$ and two cubic roots split
 the polynomial, this gives the stated kernel.
 
-Let $M M R$ start with degree $e\ge4$. One-sheet descent for the
-residual group gives $[b(Q)]$ agreeing with the killed $[a(P)]$ on
+Let $M M R$ start with degree $e\ge4$. Retain $S_{e-1}$ for $P$
+over $K_1(Q)$ and append the letters of $R$ singly inside $E_{MR}$.
+The same prefix argument using assertion 2 through length $N$ gives
+linear disjointness and preserves the step types. Lemma~\ref{onesheet}
+gives $[b(Q)]$ agreeing with the killed $[a(P)]$ on
 the ordered pair and killed on the suffix $M R$. If $[b]=0$, then
 $[a]=0$ by injectivity on adding a residual sheet of degree at least
 three over $K_1(P)$. Otherwise the shorter marked assertion gives
@@ -2263,9 +2401,13 @@ and Lemma~\ref{commute}.
 
 \begin{proof}[Proof of Corollary~\ref{oddcor}]
 Use the chord $P_1P_2$ as the initial line and start the word at
-$P_2$. The last reflection, at $P_1$, restores that chord. The local
-coordinate argument in Section 1 gives a formal identity with initial
-isometry one. If $s$ mirrors are straight, the accumulated isometry
+$P_2$. The last reflection, at $P_1$, restores that chord. In the
+analytic case use the immersed chart of Section~1 on which closure
+is identical and take its Taylor series. In the formal case invert
+the chord coordinates at the given polygon itself. Even for an
+isotropic central chord each moving edge is generic in the original
+fraction field. Both constructions give a formal line identity with
+initial isometry one. If $s$ mirrors are straight, the accumulated isometry
 has linear determinant $(-1)^s$. Theorem A makes this determinant
 one. Thus $s$ is even. Each single conic step contributes $1$ or
 $-1$ to its transported exponent, both odd. Addition of powers and
@@ -2292,7 +2434,11 @@ $\pm k$. Both possibilities contradict Theorem A.
 \begin{proof}[Proof of Corollary~\ref{evencor}]
 Necessity follows as for Corollary~\ref{oddcor}. Conversely take the
 marked choice in the statement. Reversing the reductions gives the
-line identity. The segment between any successive distinct marks
+line identity in the fraction field. The initial and final line
+maps are regular at the prescribed center. The homogeneous minors
+expressing their equality therefore vanish in the formal series
+ring by injectivity, even if an intermediate transport was undefined
+at that center. The segment between any successive distinct marks
 is on their unique joining line, including across the final cut, so
 these data give the required polygon. In the analytic case its
 formal equations hold on a neighborhood by convergence and the
@@ -2372,7 +2518,10 @@ as stated. Distinct conics have only finitely many common points and
 an advancing run uses distinct adjacent contacts generically.
 
 \paragraph{Ten reflections without lines.}
-For any nonlinear transcendental mirror $M$ take
+Apply Glutsyuk's combination with mirror adding
+\cite[Definitions 6.3--6.4, Remark 6.5 and Example 6.6]{four}
+to two reflective quadrilaterals. With a single inserted nonlinear
+transcendental mirror $M$ this gives
 \[
  M\, C_1 C_2 C_1 C_2\, M\, C_3 C_4 C_3 C_4 ,
 \]
@@ -2381,6 +2530,9 @@ Choose both quadrilaterals to be commuting squares, so the second
 $M$ uses the first contact on the restored line. The adjacent
 points are generically distinct. For instance one may start with a
 regular germ of $v=e^u$ and choose generic conics in two pencils.
+This construction supplies sufficiency. The necessity proved in
+Theorem A applies to arbitrary marked identities, with no prescribed
+decomposition into shorter billiards.
 \end{proof}
 
 \begin{proof}[Proof of Corollary~\ref{realcor}]
@@ -2401,16 +2553,42 @@ theorem.
 \end{proof}
 
 \subsection*{Reproducibility}
-The accompanying script \texttt{verify/verify.py} checks the algebraic
-identities underlying the type 4 conjugacy and type 5 advance, the
-caustic translations, the norm formulas and the conic-root uniqueness
-minors. It computes all twelve local Laurent discriminant tests,
-including the limiting line and the effect of the next jet, and
-checks the triple-point resultant, the flat commutator and the
-$a=\pm\ii$ switched differential obstruction. It also compares
-branches numerically for a type 4 pair and a type 5 triple at periods
-four and six. The orbit parity, field descent and induction are
-proved in the text.
+The accompanying script \texttt{verify/verify.py} uses SymPy for exact
+calculations. In Section~\ref{flag} it checks the flat commutators
+from \eqref{ode}, integrates the null frame equations for $a=\ii$
+and for $a=-\ii$ by exchanging $u,v$, and verifies both the
+fixed-mirror multiplier $s/m$ of $\eta$ and the switched ratio
+$1-c_1/(m(u-u_0))$ in the corresponding coordinates.
+In Section~\ref{signs} it derives the triple-point residual quadratic
+and resultant $64$. For each of the twelve flag and order pairs
+it uses two independent higher jet coefficients, compares the row
+and incidence orders, limiting line and $G_t$ with the tables, and
+checks the odd factors, including both orders of the sextic
+coefficients. Discriminants and pairwise resultants test simplicity
+and separation within each entry.
+
+For Sections~\ref{normsec} and \ref{second} it checks the type 4
+conjugacy and commutation on a signed lift, the type 5 advance,
+the graph substitution and resultants, the degree drop at $a=0$
+and the pencil involution. It verifies the caustic translation and
+factorization of \eqref{TB}, the input product $X\,JX$, the output
+norm of $X$ and the square formula for $N_m(x+y)$. It checks the
+two leading factorizations in Lemma~\ref{root}, the minor on
+$E_2,O_1,O_0,E_0$, both equal-square kernels and the generic and
+exceptional kernels at $v_0=0$. It also computes the two Laurent
+residues at $t_1=1$ over $\F_2$.
+
+At one sample line the script uses 85 decimal digits to enumerate
+all marked paths for $(AB)^2$ in types 4 and 5 and for $(CBA)^2$
+and $(AAB)^2$ in type 5. It checks transversality and distinguishes
+line return from cyclic distinctness of neighboring contacts. For
+$(AAB)^2$ only four of twelve closed paths pass the latter test,
+also after rotating the cut into a repeated pair. A separate
+four-step test uses both real intersection branches at each curved
+mirror for $v=e^u$, $v=u$, $u=e^v$, $v=u$ in that order.
+These numerical examples test individual orbits. The open-set
+conclusions, orbit parity arguments, field descent and induction
+are proved in the text.
 
 \section*{Author contributions and use of AI}
 Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
@@ -2441,11 +2619,17 @@ surfaces of constant curvature}, J. Eur. Math. Soc. (JEMS)
 \bibitem{five}
 V. Jandhyala, \emph{No five-reflective complex analytic planar billiards,
 and Ivrii's conjecture for period five}, Hexagon preprint, December 2026.
-\href{https://hexagonmath.org/2612.01865v1}{hexagon:2612.01865}.
+\href{https://hexagonmath.org/2612.01865}{hexagon:2612.01865}.
 
 \bibitem{PW}
 Q. Peng and P. Wu, \emph{Finite-Order Nondegeneracy and Measure-Zero
 Periodic Trajectories for Smooth Euclidean Billiards}, Zenodo preprint,
 December 2026. \href{https://doi.org/10.5281/zenodo.25222946}{doi:10.5281/zenodo.25222946}.
+
+\bibitem{weinreich}
+M. Weinreich, \emph{Algebraic billiards in the Fermat hyperbola},
+Adv. Math. \textbf{483} (2025), Paper No.~110674.
+\href{https://doi.org/10.1016/j.aim.2025.110674}{doi:10.1016/j.aim.2025.110674}.
+\href{https://arxiv.org/abs/2406.16172}{arXiv:2406.16172}.
 \end{thebibliography}
 \end{document}
