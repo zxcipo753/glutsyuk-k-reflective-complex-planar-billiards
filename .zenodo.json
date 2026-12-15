@@ -1,0 +1,32 @@
+{
+  "title": "Unoriented Identity Rigidity for Complex Planar Billiards and Resolution of Glutsyuk's Conjectures on k-Reflective Billiards",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliation": ""
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliation": ""
+    }
+  ],
+  "description": "We establish an unconditional Unoriented Identity Rigidity Theorem for finite compositions of specular reflections along arbitrary complex formal (in particular, complex analytic) planar curve germs in C^2 avoiding isotropic lines, together with a final complex affine Euclidean isometry. As immediate corollaries, we resolve Glutsyuk's Conjecture A for every odd k >= 3 (non-existence of odd-reflective complex analytic and complex formal planar billiards, with no restrictions on isotropic points at infinity, isotropic tangencies, singularities, or algebraicity), resolve Glutsyuk's Conjecture B for every k >= 3 (non-existence of k-reflective complex analytic planar billiards on a single irreducible analytic curve), obtain a complete structural classification of all even-k reflective complex analytic planar billiards for every even k >= 2 (recovering the k=4 classification and classifying all higher even k >= 6), and prove that no smooth real planar pseudo-billiard with arbitrary usual or skew reflection laws admits a positive-measure set or infinite-order flat germ of regular odd-k periodic orbits. The proof overcomes five complex-geometric obstructions beyond the real planar setting: plane transport with isotropic pencils, the five projective types of smooth complex conics (including a Mobius conjugacy for one-isotropic-point hyperbolas and a generic caustic and F_2[t_1^{\\pm 1}, t_2^{\\pm 1}] obstruction for isotropic parabolas), an exhaustive six-type flag classification of all twelve complex flex and hyperflex local Laurent discriminant tests for cubics and quartics, the complex isotropic logarithmic curve arising at the 1 + a^2 = 0 coincident-flag singularity, and direct unoriented two-end closure.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "complex planar billiards",
+    "k-reflective billiards",
+    "Glutsyuk conjectures",
+    "Ivrii conjecture",
+    "confocal conics",
+    "formal curve germs",
+    "dynamical systems",
+    "algebraic geometry"
+  ]
+}
